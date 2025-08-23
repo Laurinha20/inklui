@@ -1,0 +1,81 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #fafafa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #4A46E8; 
+    margin-top: 20px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+form input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    background-color: #4A46E8; 
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+form button:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background: #fff;
+    border-top: 1px solid #ddd;
+    padding: 10px 0;
+    margin-top: auto;
+}
+
+footer nav {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; 
+}
+
+footer nav a {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;   
+    font-size: 22px;       
+    margin: 5px 0;
+    padding: 5px 10px;
+    border-radius: 8px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+
+footer nav a:hover {
+    transform: scale(1.1);
+}
+
+@media (max-width: 480px) {
+    footer nav {
+        flex-direction: column;
+        align-items: center;
+    }
+}
