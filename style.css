@@ -64,3 +64,22 @@ a {
     color: #ff5252;
     font-size: 14px;
 }
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    input, button {
+        font-size: 1rem;
+        padding: 12px;
+    }
+
+    a {
+        font-size: 0.9rem;
+    }
+}
+
